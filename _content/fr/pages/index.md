@@ -14,21 +14,9 @@ status: published
 
 Une école Freinet où chaque enfant est acteur de ses apprentissages dans un environnement coopératif et bienveillant. {.poko .font-bold}
 
-{% wrapper tag="section", class="callout breathe width-prose" %}
-## Places disponibles en M3 et P1 {.poko .h3}
-
-L'école dispose actuellement de **quelques places disponibles**:
-
-- **1 place en troisième maternelle**
-- **1 place en première primaire**
-
-Si vous êtes intéressés par une de ces places, prenez contact avec le {% link url="secretariat@autre-ecole.org", type="email" %}secrétariat{% endlink %} ou la {% link url="direction@autre-ecole.org", type="email" %}direction{% endlink %} de l'école.
-{% endwrapper %}
-
-Si vous souhaitez assister à nos {% link url="les-portes-ouvertes", type="internal", collection="pages" %}**Portes ouvertes**{% endlink %}, rendez-vous sur l'onglet Inscriptions. Les informations ont été mises à jour.
+Rendez-vous sur l'onglet  {% link url="inscription", type="internal", collection="pages" %}**Inscription**{% endlink %} si vous souhaitez faire une demande de préinscription pour votre enfant. Les informations ont été mises à jour et seront accessible jusqu'au 31 décembre 2026.
 
 {% image src="/_images/dscf0355-banner-site-web.webp", aspectRatio="2" %}
-
 
 ## Notre identité
 
