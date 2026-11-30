@@ -10,6 +10,18 @@ eleventyNavigation:
 status: published
 ---
 
+## Ci-dessous,
+
+##  {% link url="https://forms.gle/di38BgdyUC5m9qTG6", type="external" %}le lien pour effectuer votre demande de préinscription{% endlink %} 
+
+## pour la rentrée prochaine, à l'été 2027 
+
+Ce lien restera accessible jusqu'au 31 décembre 2027. Il n'y a pas d'urgence à le compléter. Mais ne l'oubliez pas pour autant. 
+
+Le tirage au sort aura lieu à la fin du mois de janvier.
+
+N'hésitez pas non plus à bien relire cette page pour être certain d'avoir pris conscience du projet spécifique de l'Autre École.
+
 # S'inscrire à l'Autre École
 
 Une inscription qui est avant tout une adhésion {.poko .font-bold .text-pretty .h2}
