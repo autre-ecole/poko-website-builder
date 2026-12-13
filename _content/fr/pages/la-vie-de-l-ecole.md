@@ -22,8 +22,9 @@ L'école ouvre ses portes à 8h et les referme à 18h du lundi au vendredi. Le m
 
 Notre journée est organisée pour favoriser l'équilibre entre les différents temps d'apprentissage et le respect des rythmes des enfants:
 
-- **8h00 - 8h25**: Accueil progressif des enfants
-- **8h30 - 9h00**: Début des cours. Élèves présents en classe et prêts à participer aux activités collectives.
+- **7h45 :** Ouverture de l'école et garderie
+- **8h00 - 8h25**: Accueil progressif des enfants dans les classes
+- **8h30 - 10h10**: Début des cours à 8h30. Élèves présents en classe et prêts à participer aux activités collectives.
 - **10h10 - 10h40**: Petite détente (récréation)
 - **10h40 - 12h20**: Activités de classe
 - **12h20 - 13h40**: Repas en classe suivi de la grande détente dans la cour
@@ -31,6 +32,7 @@ Notre journée est organisée pour favoriser l'équilibre entre les différents 
 - **15h20 - 15h30**: Clôture de la classe et réalisation des services
 - **15h30 - 16h00**: Heure des parents
 - **16h00 - 18h00**: Garderie (avec collations à 16h et 17h)
+- **18h00** : Fermeture de l'école
 
 {% partial "gallery-la-vie-de-lecole.md" %}
 
