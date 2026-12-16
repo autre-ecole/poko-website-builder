@@ -1,6 +1,6 @@
 ---
 translationKey: la-commission-travaux
-order: 22
+order: 21
 lang: fr
 createdAt: 2026-10-06T20:11:00.000Z
 ldType: WebPage

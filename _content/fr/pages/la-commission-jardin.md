@@ -1,6 +1,6 @@
 ---
 translationKey: la-commission-jardin
-order: 21
+order: 20
 lang: fr
 createdAt: 2026-10-06T20:10:00.000Z
 ldType: WebPage
