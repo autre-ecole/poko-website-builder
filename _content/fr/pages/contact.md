@@ -74,6 +74,6 @@ Dans l'esprit participatif de l'Autre École, plusieurs {% link url="les-commiss
 - **Commission** {% link url="la-commission-jardin", type="internal", collection="pages" %}**Jardin**{% endlink %}: pour les projets liés aux espaces extérieurs et au potager
 - **Commission** {% link url="la-commission-fetes", type="internal", collection="pages" %}**Fêtes**{% endlink %}: pour l'organisation des événements communautaires
 - **Commission** {% link url="la-commission-digitale", type="internal", collection="pages" %}**Digitale**{% endlink %}: pour les questions liées au site web et à la gestion des données
-- **Commission** {% link url="la-commission-finance", type="internal", collection="pages" %}**Finance**{% endlink %}: pour les questions administratives et financières
+- **Commission** **Société** : pour les débats et projets liés à l'actualité et au vivre ensemble
 
 Pour obtenir les coordonnées spécifiques de chaque commission, n'hésitez pas à contacter le secrétariat.
